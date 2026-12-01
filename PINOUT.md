@@ -4,6 +4,10 @@ Standard SFP / SFP+ 20-pin electrical interface (SFF-8074i / SFF-8419). Looking 
 **contact side** of the module (the gold fingers), latch facing away from you. The MSA
 splits the pads into two rows; pins 1–10 are the lower row, 11–20 the upper.
 
+![SFP module pinout diagram: 20-pin edge of SFP and SFP+ modules, UART console on pins 2 and 7 on most GPON sticks, 3 and 6 on the Nokia G-010S-A, +3.3 V on pins 15 and 16](images/sfp-module-pinout-20-pins-uart.png)
+
+*Diagram also published with the full write-up: [GPON SFP module pinout](https://tvi.al/gpon-sfp-module-pinout/?utm_source=github-pinout).*
+
 ```
   Module gold-finger edge (contact side up)
   ┌─────────────────────────────────────────────┐

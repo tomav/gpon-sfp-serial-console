@@ -74,11 +74,13 @@ A clean diagram lives in [`PINOUT.md`](PINOUT.md).
 
 The SFP MSA does **not** define a UART. Module designers repurpose the low-speed,
 LVTTL-level pins their SoC isn't otherwise using. In practice, across the most common
-GPON and XGS-PON sticks, the console lands on the **same two pins**:
+GPON and XGS-PON sticks, the console usually lands on the **same two pins** — but not always:
 
 - **Pin 2 (TX_Fault) and pin 7 (RS0)** — by far the most common. Huawei MA5671A, the whole
   Realtek RTL960x family (V2801F, FS, C-Data…), Nokia G-010S-P and the MaxLinear-based
   WAS-110 all use this pair. See [Known modules](#known-modules).
+- **TX_Disable / MOD_ABS** (pins 3 / 6) — the Nokia G-010S-A: TX on pin 3, RX on pin 6.
+  Wired on 2 & 7, it stays silent.
 - **SDA / SCL** (pins 4 / 5) — on modules that expose the console over the I²C pins.
 - **RX_LOS / RS1** (pins 8 / 9) — occasionally.
 
